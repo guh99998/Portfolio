@@ -64,6 +64,17 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "psiu",
+    title: "Psiu",
+    problem:
+      "Estudante de Psicologia junta material de PDF, grupo e anotação solta sem saber por onde seguir. O Psiu organiza o estudo em roadmaps e trilhas, com aulas curtas, quiz, simulados do ENADE e casos clínicos, citando a fonte de cada conteúdo.",
+    outcome: "SaaS no ar com login, assinatura pelo Mercado Pago e painel de conteúdo",
+    tags: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Mercado Pago", "Playwright"],
+    live: "https://psiuestudos.com.br/",
+    image: "/projects/psiu.jpg",
+    status: "pronto",
+  },
+  {
     slug: "analise-golpes",
     title: "Golpes e Pix no Brasil",
     problem:
